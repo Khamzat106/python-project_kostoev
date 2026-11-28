@@ -17,3 +17,4 @@ try:
 except ValueError:
     print("Ошибка")
 
+
